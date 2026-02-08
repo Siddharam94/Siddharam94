@@ -27,6 +27,7 @@ I enjoy learning new technologies, applying them practically, and contributing t
 
 ### **Testing & Automation**
 - Karate Framework
+- Selenium Automation with TestNG
 - Postman
 - Swagger UI
 - SoapUI
